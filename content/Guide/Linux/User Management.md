@@ -45,3 +45,14 @@ sudo chsh -s /bin/bash username
 ```
 sudo deluser username
 ```
+
+## Samba
+### Add a User
+```bash
+sudo smbpasswd -a username
+```
+
+### Enable a User
+```bash
+sudo smbpasswd -e username
+```

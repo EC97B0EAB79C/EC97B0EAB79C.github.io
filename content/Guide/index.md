@@ -9,7 +9,17 @@ title: Guide
 - [[Guide/Linux/NVIDIA Driver|NVIDIA Driver]]
 - [[Guide/Linux/ClamAV|ClamAV]]
 - [[Guide/Linux/EasyEffects|EasyEffects]]
+- [[Guide/Linux/Build GCC|Build GCC]]
 
 ### Arch Linux
 - [[Guide/Linux/Arch/Arch Install|Arch Install]]
 	- [[Guide/Linux/Arch/ASUS-Linux|ASUS-Linux]]
+
+## Android
+- [[Guide/Android/Build and Sign an APK|Build and Sign an APK]]
+
+## Git
+- [[Guide/Git/Split a Folder into a Repository|Split a Folder into a Repository]]
+
+## Python
+- [[Guide/Python/FontForge|Merge Fonts with FontForge]]
