@@ -53,3 +53,41 @@ sudo pacman -S nvidia-open-dkms nvidia-utils
 ```
 sudo systemctl enable --now supergfxd
 ```
+
+### Ubuntu
+#### 1. List the Drivers
+
+For a desktop:
+```bash
+sudo ubuntu-drivers list
+```
+
+For a server:
+```bash
+sudo ubuntu-drivers list --gpgpu
+```
+
+#### 2. Install the Open DKMS Driver
+
+DKMS builds the open kernel modules, so it needs the kernel headers. The open modules need a Turing GPU (GTX 16, RTX 20) or newer.
+
+For a desktop:
+```bash
+sudo apt install linux-headers-$(uname -r) nvidia-dkms-<version>-open nvidia-driver-<version>-open
+```
+
+For a server:
+```bash
+sudo apt install linux-headers-$(uname -r) nvidia-dkms-<version>-server-open nvidia-driver-<version>-server-open
+```
+
+## CUDA Toolkit
+
+These steps are for Ubuntu.
+
+1. Choose your system on the [CUDA download page](https://developer.nvidia.com/cuda-downloads), and run the commands of that page.
+2. Add these lines to `~/.bashrc`:
+	```bash
+	export PATH="/usr/local/cuda-<version>/bin:$PATH"
+	export LD_LIBRARY_PATH="/usr/local/cuda-<version>/lib64:$LD_LIBRARY_PATH"
+	```

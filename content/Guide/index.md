@@ -10,6 +10,8 @@ title: Guide
 - [[Guide/Linux/ClamAV|ClamAV]]
 - [[Guide/Linux/EasyEffects|EasyEffects]]
 - [[Guide/Linux/Build GCC|Build GCC]]
+- [[Guide/Linux/PipeWire|PipeWire]]
+- [[Guide/Linux/Steam Deck Swap|Steam Deck Swap]]
 
 ### Arch Linux
 - [[Guide/Linux/Arch/Arch Install|Arch Install]]
