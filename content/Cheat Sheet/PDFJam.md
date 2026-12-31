@@ -49,3 +49,10 @@ pdfjam input.pdf 'last-1' --suffix reversed --outfile reversed_order.pdf
 ```bash
 pdfjam input.pdf --a4paper --outfile converted_a4.pdf
 ```
+
+**Convert a PDF to PNG**
+```bash
+pdftoppm -png document.pdf document
+```
+
+`pdftoppm` is a part of Poppler, not of PDFJam, and writes one PNG for each page (`document-1.png`).

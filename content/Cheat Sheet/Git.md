@@ -163,6 +163,12 @@ git reset --mixed HEAD~1
 git reset --hard HEAD~1
 ```
 
+**Reset the branch to its remote state**
+```bash
+git fetch origin
+git reset --hard origin/<branch>
+```
+
 Warning: `--hard` deletes uncommitted work. Git cannot restore it.
 
 **Find an old HEAD after a reset**
@@ -171,3 +177,86 @@ git reflog
 ```
 
 Reflog shows where HEAD was. It does not save uncommitted changes.
+
+## Stash
+
+**Save the changes, switch the branch, and apply the changes again**
+```bash
+git status
+git stash
+git checkout <branch-name>
+git stash apply
+```
+
+## Clean Up Branches
+
+**Fetch from the remote**
+```bash
+git fetch origin
+```
+
+**List the merged branches**
+```bash
+git branch --merged
+```
+
+**Delete a branch**
+```bash
+git branch -d <branch-name>
+```
+
+**Remove the records of deleted remote branches**
+```bash
+git remote prune origin
+```
+
+## Change the Last Commit
+
+**Remove a file from the last commit**
+```bash
+git rm <file>
+git commit --amend
+```
+
+`git rm` also deletes the file from the working tree. To keep the file, use `git rm --cached <file>`.
+
+If you already pushed the commit, use `git push --force-with-lease`.
+
+## Remote
+
+**Show the remotes**
+```bash
+git remote -v
+```
+
+**Change the URL of a remote**
+```bash
+git remote set-url origin git@github.com:user/repository.git
+```
+
+## Submodule
+
+**Remove the original folder first (optional)**
+```bash
+git rm -r path/to/subdirectory
+git commit -m "Remove subdirectory"
+```
+
+**Add a submodule**
+```bash
+git submodule add <url> path/to/subdirectory
+git commit -m "Add subdirectory as a submodule"
+```
+
+**Initialize and update the submodules**
+```bash
+git submodule update --init --recursive
+```
+
+**Remove a submodule**
+```bash
+git submodule deinit -f -- path/to/submodule
+git rm -f path/to/submodule
+rm -rf .git/modules/path/to/submodule
+git commit -m "Remove submodule"
+```
