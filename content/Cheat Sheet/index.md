@@ -20,8 +20,10 @@ tags:
 ## Programming
 
 - [[Cheat Sheet/Android Bitmap|Android Bitmap]]
+- [[Cheat Sheet/AWS SDK for Ruby|AWS SDK for Ruby]]
 - [[Cheat Sheet/CPP|C++]]
 - [[Cheat Sheet/ONNX|ONNX]]
+- [[Cheat Sheet/PyMongo|PyMongo]]
 - [[Cheat Sheet/Python|Python]]
 - [[Cheat Sheet/Ruby|Ruby]]
 
