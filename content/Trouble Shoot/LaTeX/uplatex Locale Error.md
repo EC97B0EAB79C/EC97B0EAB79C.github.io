@@ -7,7 +7,7 @@ date: 2025-12-25
 ## 1. Problem Description
 ### Environment
 
-| OS       | Linux arch-asus 6.18.2-arch2-1      |
+| OS       | Linux 6.18.2-arch2-1                |
 | -------- | ----------------------------------- |
 | e-upTeX  | 3.141592653-p4.1.2-u2.00-250202-2.6 |
 | kpathsea | 6.4.2/dev                           |
