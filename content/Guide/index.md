@@ -12,6 +12,7 @@ title: Guide
 - [[Guide/Linux/Build GCC|Build GCC]]
 - [[Guide/Linux/PipeWire|PipeWire]]
 - [[Guide/Linux/Steam Deck Swap|Steam Deck Swap]]
+- [[Guide/Linux/Fish|Use fish in Place of bash]]
 
 ### Arch Linux
 - [[Guide/Linux/Arch/Arch Install|Arch Install]]

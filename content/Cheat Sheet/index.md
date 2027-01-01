@@ -8,6 +8,7 @@ tags:
 - [[Cheat Sheet/7zip|7-Zip]]
 - [[Cheat Sheet/ADB|ADB]]
 - [[Cheat Sheet/Docker|Docker]]
+- [[Cheat Sheet/Fish|fish]]
 - [[Cheat Sheet/Git|Git]]
 - [[Cheat Sheet/Ollama|Ollama]]
 - [[Cheat Sheet/PDFJam|PDFJam]]
