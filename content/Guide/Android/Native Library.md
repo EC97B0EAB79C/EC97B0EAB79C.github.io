@@ -5,7 +5,7 @@ JNI lets Kotlin call C++ code. For more, see [Link Gradle to your native library
 
 ## Add C++ to a Module
 
-You need the NDK and CMake. In Android Studio, install both in **SDK Manager > SDK Tools**.
+You need the NDK and CMake. In Android Studio, install both in **SDK Manager > SDK Tools**. To install them with the command line, see [[Guide/Android/Android SDK|Install the Android SDK]].
 
 ### With the Menu
 
