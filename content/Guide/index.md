@@ -20,9 +20,15 @@ title: Guide
 
 ## Android
 - [[Guide/Android/Build and Sign an APK|Build and Sign an APK]]
+- [[Guide/Android/Native Library|Use a Native Library (JNI)]]
+- [[Guide/Android/Text to Speech|Text to Speech]]
+- [[Guide/Android/TFLite Inference|Run a TFLite Model]]
 
 ## Git
 - [[Guide/Git/Split a Folder into a Repository|Split a Folder into a Repository]]
 
 ## Python
 - [[Guide/Python/FontForge|Merge Fonts with FontForge]]
+
+## Obsidian
+- [[Guide/Obsidian/Gantt Chart|Gantt Chart from Notes]]
