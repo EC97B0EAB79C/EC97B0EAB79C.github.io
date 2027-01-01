@@ -7,16 +7,21 @@ tags:
 
 ## Install and Start
 
-### Script
+### Package
 
 **Install Ollama**
 ```bash
-curl -fsSL https://ollama.com/install.sh | sh
+sudo pacman -S ollama
 ```
 
-**Start the server**
+**Install Ollama for an NVIDIA GPU**
 ```bash
-ollama serve
+sudo pacman -S ollama-cuda
+```
+
+**Start the server now and at each start of the system**
+```bash
+sudo systemctl enable --now ollama
 ```
 
 ### Docker

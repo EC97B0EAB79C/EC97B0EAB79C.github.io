@@ -3,6 +3,25 @@ title: Python Package Cheat Sheet
 tags:
   - CheatSheet
 ---
+## Virtual Environment
+
+On Arch and CachyOS, `pip` installs packages only in a virtual environment.
+
+**Create a virtual environment**
+```bash
+python -m venv .venv
+```
+
+**Start it in bash**
+```bash
+source .venv/bin/activate
+```
+
+**Start it in fish**
+```bash
+source .venv/bin/activate.fish
+```
+
 ## Install
 
 **Install a package from the repository**

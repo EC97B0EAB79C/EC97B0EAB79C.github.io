@@ -1,6 +1,12 @@
 ---
 title: Merge Fonts with FontForge
 ---
+## Install
+
+```bash
+sudo pacman -S fontforge
+```
+
 ## Merge Two Fonts
 
 ```python

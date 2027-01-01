@@ -55,4 +55,4 @@ pdfjam input.pdf --a4paper --outfile converted_a4.pdf
 pdftoppm -png document.pdf document
 ```
 
-`pdftoppm` is a part of Poppler, not of PDFJam, and writes one PNG for each page (`document-1.png`).
+`pdftoppm` is a part of Poppler (`sudo pacman -S poppler`), not of PDFJam, and writes one PNG for each page (`document-1.png`).

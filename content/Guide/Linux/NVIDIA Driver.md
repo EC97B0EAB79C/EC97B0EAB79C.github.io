@@ -2,7 +2,7 @@
 title: NVIDIA Driver
 ---
 ## Install
-### Arch
+### Arch and CachyOS
 #### 1. Enable Multilib
 
 1. Edit `/etc/pacman.conf`:
@@ -12,13 +12,23 @@ title: NVIDIA Driver
 	```
 2. Run:
 	```bash
-	sudo pacman -Sy
+	sudo pacman -Syu
 	```
 
 #### 2. Install Drivers
+DKMS builds the open kernel modules, so it needs the headers of your kernel. The open modules need a Turing GPU (GTX 16, RTX 20) or newer.
+
+On Arch:
 ```bash
-sudo pacman -S nvidia-open-dkms nvidia-utils
+sudo pacman -S linux-headers nvidia-open-dkms nvidia-utils
 ```
+
+On CachyOS:
+```bash
+sudo pacman -S linux-cachyos-headers nvidia-open-dkms nvidia-utils
+```
+
+On CachyOS, `pacman` can ask to remove `linux-cachyos-nvidia-open`. These are ready-made modules that conflict with the DKMS package. Answer yes.
 
 #### 3. Enable DRM Modesetting
 
@@ -54,40 +64,14 @@ sudo pacman -S nvidia-open-dkms nvidia-utils
 sudo systemctl enable --now supergfxd
 ```
 
-### Ubuntu
-#### 1. List the Drivers
-
-For a desktop:
-```bash
-sudo ubuntu-drivers list
-```
-
-For a server:
-```bash
-sudo ubuntu-drivers list --gpgpu
-```
-
-#### 2. Install the Open DKMS Driver
-
-DKMS builds the open kernel modules, so it needs the kernel headers. The open modules need a Turing GPU (GTX 16, RTX 20) or newer.
-
-For a desktop:
-```bash
-sudo apt install linux-headers-$(uname -r) nvidia-dkms-<version>-open nvidia-driver-<version>-open
-```
-
-For a server:
-```bash
-sudo apt install linux-headers-$(uname -r) nvidia-dkms-<version>-server-open nvidia-driver-<version>-server-open
-```
-
 ## CUDA Toolkit
 
-These steps are for Ubuntu.
-
-1. Choose your system on the [CUDA download page](https://developer.nvidia.com/cuda-downloads), and run the commands of that page.
-2. Add these lines to `~/.bashrc`:
-	```bash
-	export PATH="/usr/local/cuda-<version>/bin:$PATH"
-	export LD_LIBRARY_PATH="/usr/local/cuda-<version>/lib64:$LD_LIBRARY_PATH"
-	```
+1. Install the toolkit:
+   ```bash
+   sudo pacman -S cuda
+   ```
+2. Log out and log in again. The package adds `/opt/cuda/bin` to `PATH`.
+3. Check the version:
+   ```bash
+   nvcc --version
+   ```

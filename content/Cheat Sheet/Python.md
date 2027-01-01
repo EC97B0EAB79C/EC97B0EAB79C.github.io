@@ -55,6 +55,8 @@ parser.add_argument('-f', '--flag',
 pip install pytest
 ```
 
+Run this in a virtual environment. See [[Cheat Sheet/Python Package|Python Package]].
+
 **Set up the project folders**
 ```
 project/

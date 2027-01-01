@@ -3,6 +3,25 @@ title: Docker Cheat Sheet
 tags:
   - CheatSheet
 ---
+## Install
+
+**Install Docker**
+```bash
+sudo pacman -S docker docker-buildx
+```
+
+**Start the service now and at each start of the system**
+```bash
+sudo systemctl enable --now docker
+```
+
+**Use Docker without `sudo`**
+```bash
+sudo usermod -aG docker username
+```
+
+Log out and log in again. Warning: a user in the group `docker` has the same rights as root.
+
 ## Images
 
 **Build an image from a Dockerfile**
@@ -88,7 +107,7 @@ docker run image_name --flag --parameter test
 
 Warning: `--privileged` gives the container full access to the host.
 
-1. Add the current user to the Docker image:
+1. Add the current user to the Docker image. The groups `plugdev` and `sudo` are for a Debian or Ubuntu image:
    ```Dockerfile
    ARG HOST_UID
    ARG HOST_GID

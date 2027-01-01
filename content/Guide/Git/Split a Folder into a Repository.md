@@ -7,7 +7,10 @@ title: Split a Folder into a Repository
    git clone <url> new-repository
    cd new-repository
    ```
-2. Download [`git-filter-repo`](https://github.com/newren/git-filter-repo) to a folder in `$PATH`.
+2. Install [`git-filter-repo`](https://github.com/newren/git-filter-repo):
+   ```bash
+   sudo pacman -S git-filter-repo
+   ```
 3. Run one of these two commands.
    - Keep the folder at its path and remove all other files:
      ```bash

@@ -1,7 +1,7 @@
 ---
 title: Build GCC
 ---
-These steps are for a system with `dnf`, for example Fedora.
+These steps are for Arch Linux and CachyOS.
 
 ## Build
 1. Download the GCC [source](https://gcc.gnu.org/).
@@ -12,7 +12,7 @@ These steps are for a system with `dnf`, for example Fedora.
    ```
 3. Install the dependencies:
    ```bash
-   sudo dnf builddep gcc
+   sudo pacman -S --needed base-devel gmp mpfr libmpc libisl zstd
    ```
 4. Configure:
    ```bash
@@ -25,13 +25,18 @@ These steps are for a system with `dnf`, for example Fedora.
    ```
 
 ## Choose the Default GCC
-1. Rename the existing binary:
+Do not rename `/usr/bin/gcc`. It belongs to the package `gcc`, and an update puts it back. Put the new GCC first in `PATH`.
+
+1. Add the folder to `PATH`.
+   - In bash, add this line to `~/.bashrc`:
+     ```bash
+     export PATH="/opt/gcc-x.y.z/bin:$PATH"
+     ```
+   - In fish, run this command one time:
+     ```bash
+     fish_add_path /opt/gcc-x.y.z/bin
+     ```
+2. Open a new terminal, and check the version:
    ```bash
-   sudo mv /usr/bin/gcc /usr/bin/gcc.original
-   ```
-2. Configure `alternatives`:
-   ```bash
-   sudo alternatives --install /usr/bin/gcc gcc /usr/bin/gcc.original 60
-   sudo alternatives --install /usr/bin/gcc gcc /opt/gcc-x.y.z/bin/gcc 50
-   sudo alternatives --config gcc
+   gcc --version
    ```

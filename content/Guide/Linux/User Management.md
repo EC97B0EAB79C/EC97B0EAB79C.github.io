@@ -24,12 +24,14 @@ groups username
 
 #### Give Sudo Rights
 ```bash
-sudo usermod -aG sudo username
+sudo usermod -aG wheel username
 ```
 
 - `usermod` is the command that changes the attributes of a user.
-- `-aG sudo` adds the user to the `sudo` group.
+- `-aG wheel` adds the user to the `wheel` group.
 - `username` is the name of the user.
+
+The group `wheel` has sudo rights only if `/etc/sudoers` or a file in `/etc/sudoers.d` has the line `%wheel ALL=(ALL:ALL) ALL`. [[Guide/Linux/Arch/Arch Install|Arch Install]] shows how to set it.
 
 ### Set Permissions
 ```bash
@@ -43,10 +45,15 @@ sudo chsh -s /bin/bash username
 
 ## Delete User
 ```
-sudo deluser username
+sudo userdel username
 ```
 
 ## Samba
+### Install
+```bash
+sudo pacman -S samba
+```
+
 ### Add a User
 ```bash
 sudo smbpasswd -a username
